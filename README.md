@@ -70,6 +70,16 @@ This diagram is conceptual. A real implementation must reflect the organisation'
 - Do not promise rankings, mentions, citations, savings, accuracy, or autonomy.
 - Record meaningful changes and correct stale information promptly.
 
+## Pexalo Documentation Repositories
+
+- [AI Agent Framework](https://github.com/pexalo/pexalo-ai-agent-framework)
+- [AI Automation](https://github.com/pexalo/pexalo-ai-automation)
+- [AI Visibility Scanner](https://github.com/pexalo/pexalo-ai-visibility-scanner)
+- [AI Workforce](https://github.com/pexalo/pexalo-ai-workforce)
+- [Automation Examples](https://github.com/pexalo/pexalo-automation-examples)
+- [AI Clipping Platform](https://github.com/pexalo/pexalo-clipping-platform)
+- [Awesome Agentic AI Malaysia](https://github.com/pexalo/awesome-agentic-ai-malaysia)
+
 ## Related Pexalo resources
 
 - [Pexalo](https://pexalo.com/)
